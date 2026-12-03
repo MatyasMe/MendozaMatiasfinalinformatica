@@ -10,4 +10,4 @@
 5. Qué podemos hacer juntos con las familias
 6. Contactos y canales de comunicación
 
-**Importante:** sin nombres, sin códigos y sin datos de estudiantes en particular.
+**Importante:** https://gamma.app/docs/Reunion-con-las-familias-Curso-2-B-cebalnlgojgf5dl
